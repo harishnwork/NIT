@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIT Student Profile</title>
+    <meta name="description" content="NIT student profile editor" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell dashboard-shell">
+      <header class="topbar dashboard-topbar">
+        <div class="brand-wrap">
+          <div class="brand-mark"><span>N</span></div>
+          <div>
+            <div class="brand-name">NIT</div>
+            <div class="brand-subtitle">Nagellas Institute of Technology</div>
+          </div>
+        </div>
+
+        <div class="dashboard-user">
+          <div>
+            <small>Profile</small>
+            <strong id="userName">Student</strong>
+          </div>
+          <div class="dashboard-actions">
+            <button id="portalButton" class="secondary-btn">Dashboard</button>
+            <button id="logoutButton" class="secondary-btn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="profile-card">
+        <div class="portal-header">
+          <div>
+            <p class="eyebrow">My profile</p>
+            <h2>Update personal details</h2>
+          </div>
+          <span class="student-badge">Masters Student</span>
+        </div>
+
+        <div class="profile-layout">
+          <div class="profile-image-wrap">
+            <img
+              id="profileImage"
+              class="profile-image"
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80"
+              alt="Student profile"
+            />
+            <label class="primary-btn full-width" for="profilePicInput"
+              >Upload Profile Picture</label
+            >
+            <input id="profilePicInput" type="file" accept="image/*" hidden />
+          </div>
+
+          <form id="profileForm" class="profile-form">
+            <label>
+              Full name
+              <input id="fullNameInput" name="full_name" type="text" required />
+            </label>
+            <label>
+              Student ID
+              <input id="userIdInput" type="text" readonly />
+            </label>
+            <label>
+              Email
+              <input id="emailInput" name="email" type="email" />
+            </label>
+            <label>
+              Phone
+              <input id="phoneInput" name="phone" type="text" />
+            </label>
+            <label>
+              Address
+              <textarea id="addressInput" name="address"></textarea>
+            </label>
+            <button type="submit" class="primary-btn full-width">
+              Save Profile
+            </button>
+          </form>
+        </div>
+      </main>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIT Faculty Dashboard</title>
+    <meta name="description" content="NIT faculty dashboard" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell dashboard-shell">
+      <header class="topbar dashboard-topbar">
+        <div class="brand-wrap">
+          <div class="brand-mark"><span>N</span></div>
+          <div>
+            <div class="brand-name">NIT</div>
+            <div class="brand-subtitle">Nagellas Institute of Technology</div>
+          </div>
+        </div>
+
+        <div class="dashboard-user">
+          <div>
+            <small>Faculty</small>
+            <strong id="userName">Staff</strong>
+          </div>
+          <button id="logoutButton" class="secondary-btn">Logout</button>
+        </div>
+      </header>
+
+      <main class="dashboard-main faculty-main">
+        <section class="portal-panel faculty-panel">
+          <div class="portal-header">
+            <div>
+              <p class="eyebrow">Faculty dashboard</p>
+              <h2>
+                Welcome back, <span id="userNamePrimary">Dr. Neha Sharma</span>
+              </h2>
+            </div>
+            <span class="student-badge">Professor</span>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="card highlight">
+              <p>Courses</p>
+              <h3>06 active</h3>
+            </div>
+            <div class="card">
+              <p>Assignments</p>
+              <h3>32 uploads</h3>
+            </div>
+            <div class="card">
+              <p>Students</p>
+              <h3>148 enrolled</h3>
+            </div>
+            <div class="card">
+              <p>Reports</p>
+              <h3>08 pending</h3>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

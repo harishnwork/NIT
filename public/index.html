@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIT Masters Portal</title>
+    <meta
+      name="description"
+      content="NIT Nagellas Institute of Technology masters portal"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-wrap">
+          <div class="brand-mark">
+            <span>N</span>
+          </div>
+          <div>
+            <div class="brand-name">NIT</div>
+            <div class="brand-subtitle">Nagellas Institute of Technology</div>
+          </div>
+        </div>
+        <nav class="topnav">
+          <a href="#features">Features</a>
+          <a href="#subjects">Subjects</a>
+          <a href="#resources">Resources</a>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <section class="hero-copy">
+          <p class="eyebrow">Masters student portal</p>
+          <h1>Learn smarter. Access everything in one place.</h1>
+          <p class="summary">
+            Your digital academic hub for coursework, assignments, books, exam
+            preparation, previous papers, and subject guidance.
+          </p>
+
+          <div class="cta-row">
+            <button class="primary-btn" id="loginButton">Student Login</button>
+            <button class="secondary-btn" id="browseButton">
+              Browse Subjects
+            </button>
+          </div>
+
+          <div class="stats">
+            <div>
+              <strong>18+</strong>
+              <span>Core subjects</span>
+            </div>
+            <div>
+              <strong>120+</strong>
+              <span>Study resources</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Access portal</span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <section class="feature-grid" id="features">
+        <article class="feature-card">
+          <div class="icon">📘</div>
+          <h3>Assignments</h3>
+          <p>Track deadlines, submissions, and your latest academic tasks.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon">🧠</div>
+          <h3>Coursework</h3>
+          <p>View learning modules, deliverables, and topic progression.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon">📝</div>
+          <h3>Previous Papers</h3>
+          <p>Prepare with prior exam patterns and solved references.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon">📚</div>
+          <h3>Books & Reading</h3>
+          <p>Access subject reading lists, notes, and digital references.</p>
+        </article>
+      </section>
+
+      <section class="subjects-section" id="subjects">
+        <div class="section-heading">
+          <p class="eyebrow">Popular subjects</p>
+          <h2>Master your semester with subject-wise resources</h2>
+        </div>
+
+        <div class="subject-grid">
+          <button class="subject-card" data-subject="Machine Learning">
+            <span class="subject-tag">AI & DS</span>
+            <h3>Machine Learning</h3>
+            <p>Assignments, project briefs, books, and model labs.</p>
+          </button>
+          <button class="subject-card" data-subject="Cloud Computing">
+            <span class="subject-tag">Systems</span>
+            <h3>Cloud Computing</h3>
+            <p>
+              Case studies, architectures, papers, and implementation notes.
+            </p>
+          </button>
+          <button class="subject-card" data-subject="Data Structures">
+            <span class="subject-tag">Core</span>
+            <h3>Data Structures</h3>
+            <p>Practice sets, exams, coding tasks, and revision notes.</p>
+          </button>
+          <button class="subject-card" data-subject="Research Methodology">
+            <span class="subject-tag">Research</span>
+            <h3>Research Methodology</h3>
+            <p>Topics, literature review aids, and proposal templates.</p>
+          </button>
+        </div>
+      </section>
+
+      <section class="portal-panel" id="portalPanel" hidden>
+        <div class="portal-header">
+          <div>
+            <p class="eyebrow">Student dashboard</p>
+            <h2>Welcome back, Aisha Nair</h2>
+          </div>
+          <span class="student-badge">M.Tech Student</span>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="card highlight">
+            <p>Selected subject</p>
+            <h3 id="selectedSubject">Machine Learning</h3>
+          </div>
+          <div class="card">
+            <p>Assignments</p>
+            <h3>04 pending</h3>
+          </div>
+          <div class="card">
+            <p>Courseworks</p>
+            <h3>07 modules</h3>
+          </div>
+          <div class="card">
+            <p>Exam prep</p>
+            <h3>14 revision packs</h3>
+          </div>
+        </div>
+
+        <div class="resource-group" id="resources">
+          <div class="resource-item">
+            <span>Assignments</span>
+            <strong>Download</strong>
+          </div>
+          <div class="resource-item">
+            <span>Coursework</span>
+            <strong>Open</strong>
+          </div>
+          <div class="resource-item">
+            <span>Previous exam papers</span>
+            <strong>View</strong>
+          </div>
+          <div class="resource-item">
+            <span>Books</span>
+            <strong>Library</strong>
+          </div>
+          <div class="resource-item">
+            <span>Exam preparation</span>
+            <strong>Practice</strong>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

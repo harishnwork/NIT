@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIT Admin Dashboard</title>
+    <meta name="description" content="NIT admin member management" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell dashboard-shell">
+      <header class="topbar dashboard-topbar">
+        <div class="brand-wrap">
+          <div class="brand-mark"><span>N</span></div>
+          <div>
+            <div class="brand-name">NIT</div>
+            <div class="brand-subtitle">Nagellas Institute of Technology</div>
+          </div>
+        </div>
+
+        <div class="dashboard-user">
+          <div>
+            <small>Admin</small>
+            <strong id="userName">Administrator</strong>
+          </div>
+          <div class="dashboard-actions">
+            <button id="logoutButton" class="secondary-btn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="admin-card">
+        <div class="portal-header">
+          <div>
+            <p class="eyebrow">Administration</p>
+            <h2>Member management</h2>
+          </div>
+          <span class="student-badge">Admin panel</span>
+        </div>
+
+        <div class="admin-layout">
+          <section>
+            <h3>Students</h3>
+            <div id="studentList" class="member-list"></div>
+          </section>
+
+          <section>
+            <h3>Faculty / Staff</h3>
+            <div id="staffList" class="member-list"></div>
+          </section>
+        </div>
+
+        <div class="portal-header" style="margin-top: 24px">
+          <div>
+            <p class="eyebrow">Quick action</p>
+            <h3 id="formModeLabel">Add Member</h3>
+          </div>
+        </div>
+
+        <form id="memberForm" class="admin-form">
+          <label>
+            Role
+            <select id="memberRole" name="role">
+              <option value="Student">Student</option>
+              <option value="Staff Faculty">Staff / Faculty</option>
+            </select>
+          </label>
+          <label>
+            User ID
+            <input id="memberUserId" name="user_id" type="text" required />
+          </label>
+          <label>
+            Password
+            <input id="memberPassword" name="password" type="text" required />
+          </label>
+          <label>
+            Full name
+            <input id="memberFullName" name="full_name" type="text" required />
+          </label>
+          <label>
+            Email
+            <input id="memberEmail" name="email" type="email" />
+          </label>
+          <label>
+            Phone
+            <input id="memberPhone" name="phone" type="text" />
+          </label>
+          <label>
+            Address
+            <textarea id="memberAddress" name="address"></textarea>
+          </label>
+          <div class="dashboard-actions">
+            <button type="submit" class="primary-btn">Save Member</button>
+            <button type="button" id="cancelMemberButton" class="secondary-btn">
+              Cancel
+            </button>
+          </div>
+        </form>
+      </main>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

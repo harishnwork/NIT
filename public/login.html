@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIT Portal Login</title>
+    <meta name="description" content="NIT student and faculty login portal" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="auth-body">
+    <div class="auth-shell">
+      <div class="auth-card">
+        <div class="brand-wrap auth-brand">
+          <div class="brand-mark">
+            <span>N</span>
+          </div>
+          <div>
+            <div class="brand-name">NIT</div>
+            <div class="brand-subtitle">Nagellas Institute of Technology</div>
+          </div>
+        </div>
+
+        <div class="auth-header">
+          <p class="eyebrow">Secure access</p>
+          <h1>Choose your portal</h1>
+        </div>
+
+        <div class="role-grid" role="tablist" aria-label="Role selection">
+          <button class="role-option active" type="button" data-role="Student">
+            <span class="role-icon">🎓</span>
+            <strong>Student</strong>
+            <small>Masters student access</small>
+          </button>
+          <button class="role-option" type="button" data-role="Staff Faculty">
+            <span class="role-icon">👩‍🏫</span>
+            <strong>Staff / Faculty</strong>
+            <small>Instructor dashboard</small>
+          </button>
+          <button class="role-option" type="button" data-role="Admin">
+            <span class="role-icon">🛡️</span>
+            <strong>Admin</strong>
+            <small>Manage members</small>
+          </button>
+        </div>
+
+        <form id="roleLoginForm" class="auth-form">
+          <input type="hidden" id="selectedRole" value="Student" />
+
+          <label>
+            User ID
+            <input id="userId" type="text" value="NIT2025001" />
+          </label>
+
+          <label>
+            Password
+            <input id="password" type="password" value="master@2025" />
+          </label>
+
+          <button type="submit" class="primary-btn full-width">
+            Continue to Dashboard
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

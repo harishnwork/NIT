@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIT Student Dashboard</title>
+    <meta
+      name="description"
+      content="NIT student dashboard for masters resources"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell dashboard-shell">
+      <header class="topbar dashboard-topbar">
+        <div class="brand-wrap">
+          <div class="brand-mark"><span>N</span></div>
+          <div>
+            <div class="brand-name">NIT</div>
+            <div class="brand-subtitle">Nagellas Institute of Technology</div>
+          </div>
+        </div>
+
+        <div class="dashboard-user">
+          <div>
+            <small>Welcome</small>
+            <strong id="userName">Student</strong>
+          </div>
+          <div class="dashboard-actions">
+            <button id="profileButton" class="secondary-btn">Profile</button>
+            <button id="logoutButton" class="secondary-btn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="dashboard-main">
+        <section class="portal-panel student-panel">
+          <div class="portal-header">
+            <div>
+              <p class="eyebrow">Student dashboard</p>
+              <h2>
+                Welcome back, <span id="userNamePrimary">Aisha Nair</span>
+              </h2>
+            </div>
+            <span class="student-badge">M.Tech Student</span>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="card highlight">
+              <p>Selected subject</p>
+              <h3 id="selectedSubject">Machine Learning</h3>
+            </div>
+            <div class="card">
+              <p>Assignments</p>
+              <h3>04 pending</h3>
+            </div>
+            <div class="card">
+              <p>Courseworks</p>
+              <h3>07 modules</h3>
+            </div>
+            <div class="card">
+              <p>Exam prep</p>
+              <h3>14 revision packs</h3>
+            </div>
+          </div>
+
+          <div class="resource-group" id="resources">
+            <div class="resource-item">
+              <span>Assignments</span><strong>Download</strong>
+            </div>
+            <div class="resource-item">
+              <span>Coursework</span><strong>Open</strong>
+            </div>
+            <div class="resource-item">
+              <span>Previous exam papers</span><strong>View</strong>
+            </div>
+            <div class="resource-item">
+              <span>Books</span><strong>Library</strong>
+            </div>
+            <div class="resource-item">
+              <span>Exam preparation</span><strong>Practice</strong>
+            </div>
+          </div>
+        </section>
+
+        <aside class="subject-sidebar">
+          <div class="sidebar-card">
+            <p class="eyebrow">Popular subjects</p>
+            <h3>Subject resources</h3>
+            <div class="mini-subject-list">
+              <button
+                class="mini-subject active"
+                data-subject="Machine Learning"
+              >
+                Machine Learning
+              </button>
+              <button class="mini-subject" data-subject="Cloud Computing">
+                Cloud Computing
+              </button>
+              <button class="mini-subject" data-subject="Data Structures">
+                Data Structures
+              </button>
+              <button class="mini-subject" data-subject="Research Methodology">
+                Research Methodology
+              </button>
+            </div>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
