@@ -56,6 +56,26 @@ const seedUsers = [
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
   },
   {
+    role: "Student",
+    user_id: "NIT2025002",
+    password: "student@2025",
+    full_name: "Arjun Menon",
+    email: "arjun.menon@nit.edu",
+    phone: "9876543210",
+    address: "Block B, Hostel 2",
+    profile_pic: null,
+  },
+  {
+    role: "Student",
+    user_id: "NIT2025003",
+    password: "student@2025",
+    full_name: "Priya Iyer",
+    email: "priya.iyer@nit.edu",
+    phone: "9876543211",
+    address: "Block C, Hostel 1",
+    profile_pic: null,
+  },
+  {
     role: "Staff Faculty",
     user_id: "NITFAC001",
     password: "faculty@2025",
@@ -65,6 +85,16 @@ const seedUsers = [
     address: "Department of Computer Science",
     profile_pic:
       "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+  },
+  {
+    role: "Staff Faculty",
+    user_id: "NITFAC002",
+    password: "faculty@2025",
+    full_name: "Prof. Rahul Das",
+    email: "rahul.das@nit.edu",
+    phone: "9988776656",
+    address: "Department of Electrical Engineering",
+    profile_pic: null,
   },
   {
     role: "Admin",

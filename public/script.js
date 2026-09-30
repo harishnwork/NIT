@@ -63,6 +63,12 @@ if (roleOptions.length) {
       applyDemoCredentials(role);
     });
   });
+
+  const requestedRole = new URLSearchParams(window.location.search).get('role');
+  const requestedRoleOption = Array.from(roleOptions).find(
+    (option) => option.dataset.role === requestedRole,
+  );
+  requestedRoleOption?.click();
 }
 
 if (authForm) {
@@ -231,6 +237,7 @@ if (profileForm) {
 }
 
 const adminForm = document.getElementById("memberForm");
+const memberFormDropdown = document.getElementById("memberFormDropdown");
 const studentList = document.getElementById("studentList");
 const staffList = document.getElementById("staffList");
 
@@ -282,6 +289,7 @@ const loadMembers = async () => {
         if (!member) return;
 
         if (adminForm) {
+          if (memberFormDropdown) memberFormDropdown.open = true;
           adminForm.dataset.mode = "edit";
           adminForm.dataset.memberId = String(member.id);
           document.getElementById("formModeLabel").textContent = "Edit Member";

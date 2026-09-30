@@ -90,11 +90,13 @@ button {
 
 .brand-name {
   font-weight: 1200;
+  font-size: 1.6rem;
+
   letter-spacing: 0.12em;
 }
 
 .brand-subtitle {
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   color: var(--muted);
 }
 
@@ -107,6 +109,54 @@ button {
   color: var(--muted);
   text-decoration: none;
   font-weight: 600;
+}
+
+.nav-dropdown {
+  position: relative;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.nav-dropdown summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.nav-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-dropdown summary::after {
+  content: "▾";
+  margin-left: 6px;
+}
+
+.nav-dropdown[open] summary::after {
+  content: "▴";
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  min-width: 180px;
+  padding: 10px;
+  background: #101d2b;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.nav-dropdown-menu a {
+  display: block;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.nav-dropdown-menu a:hover,
+.nav-dropdown-menu a:focus-visible {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .hero {
@@ -651,6 +701,25 @@ button {
 .member-list {
   display: grid;
   gap: 14px;
+}
+
+.member-dropdown {
+  margin-top: 20px;
+}
+
+.member-dropdown summary {
+  width: fit-content;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.member-dropdown summary:hover,
+.member-dropdown summary:focus-visible {
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .member-card {
