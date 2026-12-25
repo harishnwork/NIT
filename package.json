@@ -1,6 +1,6 @@
 {
   "name": "graphql-crud-microservice",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A production-oriented Node.js GraphQL CRUD microservice.",
   "type": "module",
@@ -11,7 +11,8 @@
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
     "test": "node --test",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
   },
   "dependencies": {
     "@apollo/server": "^4.11.3",
